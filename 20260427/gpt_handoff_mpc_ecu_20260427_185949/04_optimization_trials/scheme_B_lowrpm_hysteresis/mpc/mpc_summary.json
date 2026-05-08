@@ -1,0 +1,57 @@
+{
+  "config": {
+    "data_file": "engine_data.csv",
+    "model_file": "outputs_identify\\identified_mpc_model.npz",
+    "output_dir": "outputs_mpc_kf_deadzone",
+    "pred_horizon": 8,
+    "ctrl_horizon": 1,
+    "qy": 0.015,
+    "ru": 1e-06,
+    "rdu": 8,
+    "output_min": 0.0,
+    "output_max": 6400.0,
+    "du_min": -4.0,
+    "du_max": 4.0,
+    "du_candidates": [
+      -4.0,
+      0.0,
+      4.0
+    ],
+    "u_init": 900.0,
+    "beam_width": 3,
+    "error_deadzone_rpm": 100.0,
+    "decimate_ticks": 5,
+    "lowrpm_ref_limit": 16000.0,
+    "lowrpm_reverse_guard_rpm": 220.0,
+    "use_kalman_filter": true,
+    "q_kf": 400.0,
+    "r_kf": 25000.0,
+    "p0_kf": 10000.0
+  },
+  "model_info": {
+    "dt": 0.02,
+    "na": 2,
+    "nb": 1,
+    "u_min_model": 835.0,
+    "u_max_model": 3395.0,
+    "y_min_model": 14869.087912087913,
+    "y_max_model": 36013.86818181818
+  },
+  "metrics": {
+    "mpc_true_vs_ref": {
+      "rmse": 819.9430442568221,
+      "mae": 366.8976767662769,
+      "max_abs_err": 3939.5044412991265
+    },
+    "mpc_kf_vs_ref": {
+      "rmse": 839.9783320086443,
+      "mae": 377.5034638122588,
+      "max_abs_err": 3939.504219453749
+    },
+    "pid_vs_ref": {
+      "rmse": 913.5086243148793,
+      "mae": 526.8246540462745,
+      "max_abs_err": 4125.0
+    }
+  }
+}

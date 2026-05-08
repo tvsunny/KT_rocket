@@ -1,0 +1,37 @@
+{
+  "config": {
+    "data_file": "engine_data.csv",
+    "output_dir": "outputs_identify",
+    "dt": 0.02,
+    "train_ratio": 0.3,
+    "tail_ratio": 0.7,
+    "na_candidates": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "nb_candidates": [
+      1,
+      2,
+      3
+    ],
+    "order_penalty": 0.05
+  },
+  "selected_model": {
+    "na": 2,
+    "nb": 1
+  },
+  "test_metrics": {
+    "na": 2,
+    "nb": 1,
+    "rmse_1step_test": 7.9131849007646515,
+    "mae_1step_test": 1.4672372789661592,
+    "mape_1step_test": 0.004374955535912518,
+    "rmse_free_test": 74.64355099501174,
+    "mae_free_test": 55.01243708455329,
+    "mape_free_test": 0.16568818640283497
+  }
+}

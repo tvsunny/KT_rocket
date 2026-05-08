@@ -1,0 +1,60 @@
+# C/C++ 编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# 依赖文件
+*.d
+*.dep
+
+# 调试文件
+*.pdb
+*.idb
+*.exe.embed.manifest
+*.exe.intermediate.manifest
+
+# IDE 和编辑器
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.bak
+*.cache
+
+# 压缩包
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 系统文件
+$RECYCLE.BIN/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# Keil工程用户特定文件
+**/*.uvguix.*
+**/*.uvoptx
+
+# CMSIS DSP/NN 第三方库（可通过STM32CubeMX重新生成）
+**/CMSIS/DSP/
+**/CMSIS/NN/
